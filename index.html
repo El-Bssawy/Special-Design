@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Special Design</title>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="موقع ويب احترافي تم تطويره باستخدام HTML و CSS و JavaScript، يحتوي على تصميم متجاوب، تفاعلات ديناميكية، وتجربة مستخدم سلسة، ويعرض مهاراتي ومشاريعي في تطوير الويب."
+    />
+    <meta
+      name="keywords"
+      content="HTML, CSS, JavaScript, Web Development, Front End, Responsive Design, Portfolio, Web Projects, UI, UX"
+    />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Render All Elements Normally  -->
+    <link rel="stylesheet" href="CSS/normalize.css" />
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="CSS/font-awesome.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Main Template CSS File -->
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <!-- Start Settings Box -->
+    <div class="settings-box">
+      <div class="toggle-settings">
+        <i class="fa fa-gear"></i>
+      </div>
+      <div class="settings-container">
+        <div class="option-box">
+          <h4>Colors</h4>
+          <ul class="colors-list">
+            <li class="active" data-color="#03a9f4"></li>
+            <li data-color="#e91e63"></li>
+            <li data-color="#009688"></li>
+            <li data-color="#ff9800"></li>
+            <li data-color="#4caf50"></li>
+            <li data-color="#3f51b5"></li>
+            <li data-color="#673ab7"></li>
+            <li data-color="#9c27b0"></li>
+            <li data-color="#0089ff"></li>
+          </ul>
+        </div>
+        <div class="option-box">
+          <h4>Random Background</h4>
+          <div class="random-backgrounds">
+            <span class="yes active" data-background="yes">Yes</span>
+            <span class="no" data-background="no">No</span>
+          </div>
+        </div>
+        <div class="option-box">
+          <h4>Show Bullets</h4>
+          <div class="bullets-option">
+            <span class="yes active" data-display="show">Yes</span>
+            <span class="no" data-display="hide">No</span>
+          </div>
+        </div>
+        <button class="reset-option">Reset Option</button>
+      </div>
+    </div>
+    <!-- End Settings Box -->
+    <!-- Start Nav Bullets -->
+    <div class="nav-bullets">
+      <div class="bullet" data-section=".about-us">
+        <div class="tooltip">About</div>
+      </div>
+      <div class="bullet" data-section=".our-skills">
+        <div class="tooltip">Skills</div>
+      </div>
+      <div class="bullet" data-section=".gallery">
+        <div class="tooltip">Gallery</div>
+      </div>
+      <div class="bullet" data-section=".timeline">
+        <div class="tooltip">Timeline</div>
+      </div>
+      <div class="bullet" data-section=".features">
+        <div class="tooltip">Features</div>
+      </div>
+      <div class="bullet" data-section=".testimonilas">
+        <div class="tooltip">Testimonilas</div>
+      </div>
+    </div>
+    <!-- End Nav Bullets -->
+    <!-- Start Landing Page Section -->
+    <div class="landing-page">
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="header-area">
+          <div class="logo">Special Design</div>
+          <nav>
+            <ul>
+              <li><a href="#" data-section=".about-us">About</a></li>
+              <li><a href="#" data-section=".our-skills">Skills</a></li>
+              <li><a href="#" data-section=".gallery">Gallery</a></li>
+              <li><a href="#" data-section=".timeline">Timeline</a></li>
+              <li><a href="#" data-section=".features">Features</a></li>
+              <li><a href="#" data-section=".testimonilas">Testimonilas</a></li>
+            </ul>
+            <button class="toggle-menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </nav>
+        </div>
+      </div>
+      <div class="intro">
+        <h1>We Are <span>Creative</span> Agency</h1>
+        <p>
+          We Can Improve Your Skills And Make You better More Than First. If You
+          Subscrip With Us You Will Love Us, Because We Are Creative.
+        </p>
+      </div>
+    </div>
+    <!-- End Landing Page Section -->
+    <!-- Start About Us Section -->
+    <div class="about-us">
+      <div class="container">
+        <div class="info-box">
+          <h2 class="main-title">About Us</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis
+            ipsum, tenetur dolores esse magni ratione distinctio! Quod iusto
+            neque fuga, maxime quos nostrum quibusdam dicta deserunt blanditiis
+            non voluptate id?
+          </p>
+        </div>
+        <div class="image-box">
+          <img src="Images/about-us.jpg" alt="Image" draggable="false" />
+        </div>
+      </div>
+    </div>
+    <!-- End About Us Section -->
+    <!-- Start Our Skills Section -->
+    <div class="our-skills">
+      <div class="container">
+        <h2 class="main-title">Our Skills</h2>
+        <div class="skill-box">
+          <div class="skill-name">HTML</div>
+          <div class="skill-progress">
+            <span data-progress="80%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">CSS</div>
+          <div class="skill-progress">
+            <span data-progress="70%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-progress">
+            <span data-progress="90%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">Python</div>
+          <div class="skill-progress">
+            <span data-progress="80%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">PHP</div>
+          <div class="skill-progress">
+            <span data-progress="60%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">MySQL</div>
+          <div class="skill-progress">
+            <span data-progress="50%"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Our Skills Section -->
+    <!-- Start Gallery Section -->
+    <div class="gallery">
+      <h2 class="main-title">Our Gallery</h2>
+      <div class="container">
+        <div class="images-box">
+          <img src="Images/Gallery/01.jpg" alt="Image One" draggable="false" />
+          <img src="Images/Gallery/02.jpg" alt="Image Two" draggable="false" />
+          <img
+            src="Images/Gallery/03.jpg"
+            alt="Image Three"
+            draggable="false"
+          />
+          <img src="Images/Gallery/04.jpg" alt="Image Four" draggable="false" />
+          <img src="Images/Gallery/05.jpg" alt="Image Five" draggable="false" />
+          <img src="Images/Gallery/06.png" alt="Image Six" draggable="false" />
+          <img
+            src="Images/Gallery/07.jpg"
+            alt="Image seven"
+            draggable="false"
+          />
+          <img
+            src="Images/Gallery/08.jpg"
+            alt="Image Eight"
+            draggable="false"
+          />
+          <img src="Images/Gallery/09.jpg" alt="Image Nine" draggable="false" />
+          <img src="Images/Gallery/10.jpg" alt="Image Ten" draggable="false" />
+        </div>
+      </div>
+    </div>
+    <!-- End Gallery Section -->
+    <!-- Start Timeline Section -->
+    <div class="timeline">
+      <h2 class="main-title">timeline</h2>
+      <div class="container">
+        <div class="timeline-content">
+          <div class="year">2024</div>
+          <div class="left">
+            <div class="content">
+              <h3>When We Started Our Journy</h3>
+              <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Deleniti ex molestiae illo nisi quaerat veniam beatae aliquid
+                eligendi. Aliquid tenetur quas ex, sequi porro nam commodi
+                placeat maxime nobis quam?
+              </p>
+            </div>
+          </div>
+          <div class="clear-fix"></div>
+          <div class="right">
+            <div class="content">
+              <h3>Testing Heading</h3>
+              <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Deleniti ex molestiae illo nisi quaerat veniam beatae aliquid
+                eligendi. Aliquid tenetur quas ex, sequi porro nam commodi
+                placeat maxime nobis quam?
+              </p>
+            </div>
+          </div>
+          <div class="clear-fix"></div>
+          <div class="year">
+            <span class="time"></span>
+          </div>
+          <div class="left">
+            <div class="content">
+              <h3>And We're Still Going</h3>
+              <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Deleniti ex molestiae illo nisi quaerat veniam beatae aliquid
+                eligendi. Aliquid tenetur quas ex, sequi porro nam commodi
+                placeat maxime nobis quam?
+              </p>
+            </div>
+          </div>
+          <div class="clear-fix"></div>
+          <div class="right">
+            <div class="content">
+              <h3>Testing Heading</h3>
+              <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Deleniti ex molestiae illo nisi quaerat veniam beatae aliquid
+                eligendi. Aliquid tenetur quas ex, sequi porro nam commodi
+                placeat maxime nobis quam?
+              </p>
+            </div>
+          </div>
+          <div class="clear-fix"></div>
+        </div>
+      </div>
+    </div>
+    <!-- End Timeline Section -->
+    <!-- Start Features Section -->
+    <div class="features">
+      <h2 class="main-title">Our Features</h2>
+      <div class="container">
+        <div class="feat-box">
+          <img
+            src="Images/Features/programming.svg"
+            alt="Image"
+            draggable="false"
+          />
+          <h4>Development</h4>
+          <p>
+            We are professional marketeers, we will do anything you imagine in
+            no time.
+          </p>
+        </div>
+        <div class="feat-box">
+          <img
+            src="Images/Features/advertising.svg"
+            alt="Image"
+            draggable="false"
+          />
+          <h4>Marketing</h4>
+          <p>
+            We are professional marketeers, we will do anything you imagine in
+            no time.
+          </p>
+        </div>
+        <div class="feat-box">
+          <img
+            src="Images/Features/hosting-icon.svg"
+            alt="Image"
+            draggable="false"
+          />
+          <h4>Hosting</h4>
+          <p>
+            We are professional marketeers, we will do anything you imagine in
+            no time.
+          </p>
+        </div>
+        <div class="feat-box">
+          <img
+            src="Images/Features/mobile-app.svg"
+            alt="Image"
+            draggable="false"
+          />
+          <h4>Mobile Develope</h4>
+          <p>
+            We are professional marketeers, we will do anything you imagine in
+            no time.
+          </p>
+        </div>
+        <div class="feat-box">
+          <img
+            src="Images/Features/graphic-design.svg"
+            alt="Image"
+            draggable="false"
+          />
+          <h4>Cloud and Servers</h4>
+          <p>
+            We are professional marketeers, we will do anything you imagine in
+            no time.
+          </p>
+        </div>
+        <div class="feat-box">
+          <img
+            src="Images/Features/web-design.svg"
+            alt="Image"
+            draggable="false"
+          />
+          <h4>Seo</h4>
+          <p>
+            We are professional marketeers, we will do anything you imagine in
+            no time.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- End Features Section -->
+    <!-- Start Testimonilas Section -->
+    <div class="testimonilas">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="content">
+          <div class="box">
+            <p>
+              Iam very happy with the product its amazing and i recieve it very
+              fast and the price was amazing.
+            </p>
+            <h3>Ahmed Mosaad</h3>
+            <p>CEO At Company</p>
+          </div>
+          <div class="box">
+            <p>
+              Iam very happy with the product its amazing and i recieve it very
+              fast and the price was amazing.
+            </p>
+            <h3>Mohamed Ibrahim</h3>
+            <p>CEO At Company</p>
+          </div>
+          <div class="box">
+            <p>
+              Iam very happy with the product its amazing and i recieve it very
+              fast and the price was amazing.
+            </p>
+            <h3>Sherief Ashraf</h3>
+            <p>CEO At Company</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Testimonilas Section -->
+    <!-- Start Contact Us Section -->
+    <div class="contact">
+      <h2 class="main-title">contact us</h2>
+      <div class="container">
+        <form>
+          <div class="left">
+            <input type="text" placeholder="Your Name" name="name" />
+            <input type="text" placeholder="Your Phone" name="phone" />
+            <input type="email" placeholder="Your Email" name="email" />
+            <input type="text" placeholder="Your Subject" name="subject" />
+          </div>
+          <div class="right">
+            <textarea name="message" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send" />
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- End Contact Us Section -->
+    <!-- Start Footer Section -->
+    <footer>
+      <p>Made With Love By El-Bssawy &copy; <span class="time"></span></p>
+    </footer>
+    <!-- End Footer Section -->
+    <div class="scroll-to-top">
+      <i class="fa fa-angle-double-up"></i>
+    </div>
+    <script src="JS/script.js"></script>
+  </body>
+</html>
